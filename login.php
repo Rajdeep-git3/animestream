@@ -355,7 +355,7 @@
             
             <!-- Login Form -->
             <div id="login-form" class="form-content">
-                <form action="login_handler.php" method="POST">
+                <form action="backend/login_handler.php" method="POST">
                     <div class="input-group">
                         <label>Email or Username</label>
                         <div class="input-wrapper">
@@ -397,7 +397,7 @@
 
             <!-- Register Form -->
             <div id="register-form" class="form-content">
-                <form action="register.php" method="POST">
+                <form action="backend/register.php" method="POST">
                     <div class="input-group">
                         <label>Username</label>
                         <div class="input-wrapper">
