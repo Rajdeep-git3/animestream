@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watching Solo Leveling Episode 12 - AnimeStream</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --primary-color: #5a2e91; /* Purple accent */
+            --secondary-color: #1a1a1a; /* Dark background */
+            --bg-dark: #0f0f0f;
+            --card-bg: #1e1e1e;
+            --text-main: #ffffff;
+            --text-muted: #b3b3b3;
+            --accent-blue: #00a8ff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* --- Navigation --- */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(26, 26, 26, 0.95);
+            padding: 1rem 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--text-main);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .search-container {
+            position: relative;
+            width: 300px;
+        }
+
+        .search-container input {
+            width: 100%;
+            padding: 8px 15px 8px 35px;
+            border-radius: 20px;
+            border: none;
+            background-color: #333;
+            color: white;
+            outline: none;
+        }
+
+        .search-container i {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        /* --- Breadcrumbs --- */
+        .breadcrumbs {
+            padding: 20px 5%;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .breadcrumbs a:hover {
+            color: var(--primary-color);
+        }
+
+        .breadcrumbs span {
+            margin: 0 10px;
+        }
+
+        /* --- Main Content Layout --- */
+        .watch-container {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 30px;
+            padding: 0 5%;
+            margin-bottom: 50px;
+        }
+
+        /* --- Video Player Section --- */
+        .video-section {
+            width: 100%;
+        }
+
+        .video-header {
+            margin-bottom: 15px;
+        }
+
+        .video-header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .video-header span {
+            color: var(--primary-color);
+        }
+
+        /* Responsive Iframe Wrapper */
+        .player-wrapper {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            background-color: #000;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .player-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* --- Episode Navigation --- */
+        .episode-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            background-color: var(--card-bg);
+            padding: 15px 20px;
+            border-radius: 10px;
+        }
+
+        .nav-btn {
+            background-color: #333;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-btn:hover {
+            background-color: var(--primary-color);
+        }
+
+        /* --- Episode List --- */
+        .episode-list-container {
+            margin-top: 30px;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .episode-list-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+        }
+
+        .episode-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+            gap: 10px;
+            max-height: 200px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        /* Custom Scrollbar */
+        .episode-grid::-webkit-scrollbar {
+            width: 5px;
+        }
+        .episode-grid::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        .episode-grid::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 10px;
+        }
+
+        .ep-item {
+            background-color: #333;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .ep-item:hover {
+            background-color: var(--primary-color);
+        }
+
+        .ep-item.active {
+            background-color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(90, 46, 145, 0.5);
+        }
+
+        /* --- Anime Details --- */
+        .anime-details {
+            margin-top: 40px;
+            display: flex;
+            gap: 30px;
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .details-poster {
+            width: 200px;
+            flex-shrink: 0;
+        }
+
+        .details-poster img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .details-info h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .meta-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .meta-row span i {
+            color: var(--primary-color);
+            margin-right: 5px;
+        }
+
+        .genre-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .genre-tag {
+            background-color: #333;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            transition: var(--transition);
+        }
+
+        .genre-tag:hover {
+            background-color: var(--primary-color);
+        }
+
+        .description {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        /* --- Sidebar --- */
+        .sidebar-section {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .sidebar-section h3 {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+        }
+
+        .top-anime-list li {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .rank {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            min-width: 25px;
+        }
+
+        .top-thumb {
+            width: 50px;
+            height: 70px;
+            border-radius: 5px;
+            object-fit: cover;
+        }
+
+        .top-info h4 {
+            font-size: 0.85rem;
+            margin-bottom: 3px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .top-info span {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+        }
+
+        /* --- Recommended Section --- */
+        .recommended-section {
+            margin-top: 50px;
+        }
+
+        .section-title {
+            margin-bottom: 20px;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 15px;
+        }
+
+        .anime-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .anime-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .anime-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .poster-wrapper {
+            position: relative;
+            aspect-ratio: 2/3;
+            overflow: hidden;
+        }
+
+        .poster-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .anime-card:hover .poster-wrapper img {
+            scale: 1.1;
+        }
+
+        .anime-info {
+            padding: 12px;
+        }
+
+        .anime-info h3 {
+            font-size: 0.9rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--secondary-color);
+            padding: 50px 5% 20px;
+            margin-top: 50px;
+            border-top: 1px solid #333;
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* --- Mobile Menu Toggle (CSS Only) --- */
+        #menu-toggle {
+            display: none;
+        }
+
+        .menu-icon {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 1100px) {
+            .watch-container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 1rem 20px;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--secondary-color);
+                flex-direction: column;
+                padding: 20px;
+                gap: 15px;
+                text-align: center;
+            }
+            #menu-toggle:checked ~ .nav-links {
+                display: flex;
+            }
+            .menu-icon {
+                display: block;
+            }
+            .search-container {
+                width: 150px;
+            }
+            .anime-details {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .meta-row {
+                justify-content: center;
+            }
+            .genre-tags {
+                justify-content: center;
+            }
+            .sidebar {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .anime-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            }
+            .video-header h1 {
+                font-size: 1.2rem;
+            }
+            .nav-btn span {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="/index.html">
+            <i class="fas fa-play-circle"></i>
+            Anime<span> Stream</span></a>
+        </div>
+        
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <i class="fas fa-bars"></i>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">TV Series</a></li>
+            <li><a href="#">Most Popular</a></li>
+            <li><a href="#">Top Airing</a></li>
+        </ul>
+
+        <div class="search-container">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search anime...">
+        
+        </div>
+
+        <a href="/login.html" class="btn-signin">
+                 Sign In
+            </a>
+
+            <div class="share-icon">
+                    </div>
+            
+    </nav>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <a href="index.html">Home</a> <span>/</span> <a href="#">TV Series</a> <span>/</span> <a href="#">Solo Leveling</a> <span>/</span> Episode 12
+    </div>
+
+    <main class="watch-container">
+        <!-- Left Column: Video & Details -->
+        <div class="main-content">
+            
+            <!-- Video Player Section -->
+            <section class="video-section">
+                <div class="video-header">
+                    <h1>Solo Leveling - <span>Episode 12</span></h1>
+                </div>
+
+                <div class="player-wrapper">
+                    <!-- FUNCTIONAL IFRAME PLAYER -->
+                    <!-- Replace the src with your actual streaming link -->
+                    <iframe src="https://gogoanime.me.uk/newplayer.php?id=solo-leveling-18718?ep=114721&type=hd-1&category=dub" width="100%" height="100%" frameborder="0" scrolling="no" allowfullscreen></iframe>
+                </div>
+
+                <!-- Episode Navigation -->
+                <div class="episode-nav">
+                    <a href="#" class="nav-btn"><i class="fas fa-backward"></i> <span>Prev</span></a>
+                    <div style="display: flex; gap: 10px;">
+                        <a href="#" class="nav-btn"><i class="fas fa-list"></i> <span>All Episodes</span></a>
+                        <a href="#" class="nav-btn"><i class="fas fa-comments"></i> <span>Comments</span></a>
+                    </div>
+                    <a href="#" class="nav-btn"><span>Next</span> <i class="fas fa-forward"></i></a>
+                </div>
+
+                <!-- Episode List -->
+                <div class="episode-list-container">
+                    <div class="episode-list-header">
+                        <h3>List of Episodes</h3>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Current: Ep 12</span>
+                    </div>
+                    <div class="episode-grid">
+                        <a href="#" class="ep-item">1</a>
+                        <a href="#" class="ep-item">2</a>
+                        <a href="#" class="ep-item">3</a>
+                        <a href="#" class="ep-item">4</a>
+                        <a href="#" class="ep-item">5</a>
+                        <a href="#" class="ep-item">6</a>
+                        <a href="#" class="ep-item">7</a>
+                        <a href="#" class="ep-item">8</a>
+                        <a href="#" class="ep-item">9</a>
+                        <a href="#" class="ep-item">10</a>
+                        <a href="#" class="ep-item">11</a>
+                        <a href="#" class="ep-item active">12</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Anime Details Section -->
+            <section class="anime-details">
+                <div class="details-poster">
+                    <img src="/solo.jpg" alt="Solo Leveling">
+                </div>
+                <div class="details-info">
+                    <h2>Solo Leveling</h2>
+                    <div class="meta-row">
+                        <span><i class="fas fa-star"></i> 9.1</span>
+                        <span><i class="fas fa-calendar"></i> 2024</span>
+                        <span><i class="fas fa-clock"></i> 24 min</span>
+                        <span><i class="fas fa-closed-captioning"></i> Sub | Dub</span>
+                    </div>
+                    <div class="genre-tags">
+                        <a href="#" class="genre-tag">Action</a>
+                        <a href="#" class="genre-tag">Adventure</a>
+                        <a href="#" class="genre-tag">Fantasy</a>
+                    </div>
+                    <p class="description">
+                        In a world where hunters, humans who possess magical abilities, must battle deadly monsters to protect the human race from certain annihilation, a notoriously weak hunter named Sung Jinwoo finds himself in a struggle for survival. After narrowly surviving an overwhelmingly powerful double dungeon that nearly wipes out his entire party, a mysterious program called the System chooses him as its sole player and in turn, gives him the extremely rare ability to level up in strength, possibly beyond any known limits.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Recommended Section -->
+            <section class="recommended-section">
+                <div class="section-title">
+                    <h3>You Might Also Like</h3>
+                </div>
+                <div class="anime-grid">
+                    <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/jujutsu kaisen.jpg" alt="Jujutsu Kaisen">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Jujutsu Kaisen</h3>
+                        </div>
+                    </div>
+                    <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/chainsaw-man.jpg" alt="Chainsaw Man">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Chainsaw Man</h3>
+                        </div>
+                    </div>
+                    <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/aot.jpg" alt="Attack on Titan">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Attack on Titan</h3>
+                        </div>
+                    </div>
+                    <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/bleach.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Bleach: TYBW</h3>
+                        </div>
+                    </div>
+
+                    <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/mao.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Mao</h3>
+                        </div>
+                    </div>
+
+                     <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/chainsaw-man.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Chainsaw Man</h3>
+                        </div>
+                    </div>
+
+                     <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/bking.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>B King</h3>
+                        </div>
+                    </div>
+
+                     <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/fullmetal.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Fullmetal Alchemist</h3>
+                        </div>
+                    </div>
+
+                     <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/jujutsu kaisen.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>jujutsu kaisen</h3>
+                        </div>
+                    </div>
+
+                     <div class="anime-card">
+                        <div class="poster-wrapper">
+                            <img src="/demon-slayer.jpg" alt="Bleach">
+                        </div>
+                        <div class="anime-info">
+                            <h3>Demon Slayer</h3>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </section>
+
+            <div class="section-title">
+                    <h3>HOTEST PICKED ANIME</h3>
+                </div>
+                        <section class="anime-details" style="background-image: url(https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bzRvYXE0OTd1ZWExZ3hhcTV3Z2F1Y3JkaW16aTZ0eXcxMjN0b3YxdyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/KUsBAKV7zBoc1rADlQ/giphy.gif);">
+                <div class="details-poster">
+                    <img src="/demon.jpg" alt="Solo Leveling">
+                </div>
+                <div class="details-info">
+                    <h2>Demon Slayer</h2>
+                    <div class="meta-row">
+                        <span><i class="fas fa-star"></i> 9.1</span>
+                        <span><i class="fas fa-calendar"></i> 2024</span>
+                        <span><i class="fas fa-clock"></i> 24 min</span>
+                        <span><i class="fas fa-closed-captioning"></i> Sub | Dub</span>
+                    </div>
+                    <div class="genre-tags">
+                        <a href="#" class="genre-tag">Action</a>
+                        <a href="#" class="genre-tag">Adventure</a>
+                        <a href="#" class="genre-tag">Fantasy</a>
+                    </div>
+
+                  
+                </div>
+            </section>
+
+            
+
+            
+        </div>
+
+        
+
+        <!-- Right Column: Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>Top Airing</h3>
+                <ul class="top-anime-list">
+                    <li>
+                        <span class="rank">01</span>
+                        <img src="/jujutsu kaisen.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Jujutsu Kaisen</h4>
+                            <span>TV • 24 eps</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="rank">02</span>
+                        <img src="/one-piece.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>One Piece</h4>
+                            <span>TV • 1000+ eps</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="rank">03</span>
+                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Chainsaw Man</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">04</span>
+                        <img src="/enter.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Enter the Garden</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">05</span>
+                        <img src="/bking.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>B.king</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">06</span>
+                        <img src="/mao.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Mao</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">07</span>
+                        <img src="/class.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Classroom of Elite</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">08</span>
+                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Chainsaw Man</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Most Popular</h3>
+                <ul class="top-anime-list">
+                    <li>
+                        <span class="rank">01</span>
+                        <img src="/aot.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Attack on Titan</h4>
+                            <span>TV • 75 eps</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="rank">02</span>
+                        <img src="/spy-x-family.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Spy x Family</h4>
+                            <span>TV • 25 eps</span>
+                        </div>
+                    </li>
+
+                      <li>
+                        <span class="rank">03</span>
+                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Chainsaw Man</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">04</span>
+                        <img src="/enter.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Enter the Garden</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">05</span>
+                        <img src="/bking.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>B.king</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">06</span>
+                        <img src="/mao.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Mao</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">07</span>
+                        <img src="/class.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Classroom of Elite</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">08</span>
+                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Chainsaw Man</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="rank">09</span>
+                        <img src="/demon-slayer.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Demon Slayer</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="rank">10</span>
+                        <img src="/enter.jpg" class="top-thumb" alt="thumb">
+                        <div class="top-info">
+                            <h4>Enter the Garden</h4>
+                            <span>TV • 12 eps</span>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+
+
+            <div class="sidebar-section">
+                <h3>Genres</h3>
+                <div class="genre-list">
+                    <a href="#" class="genre-tag">Action</a>
+                    <a href="#" class="genre-tag">Adventure</a>
+                    <a href="#" class="genre-tag">Comedy</a>
+                    <a href="#" class="genre-tag">Drama</a>
+                    <a href="#" class="genre-tag">Fantasy</a>
+                    <a href="#" class="genre-tag">Horror</a>
+                    <a href="#" class="genre-tag">Mystery</a>
+                    <a href="#" class="genre-tag">Romance</a>
+                    <a href="#" class="genre-tag">Sci-Fi</a>
+                    <a href="#" class="genre-tag">Sports</a>
+                    <a href="#" class="genre-tag">Thriller</a>
+                    <a href="#" class="genre-tag">Action</a>
+                    <a href="#" class="genre-tag">Adventure</a>
+                    <a href="#" class="genre-tag">Comedy</a>
+                    <a href="#" class="genre-tag">Drama</a>
+                    <a href="#" class="genre-tag">Fantasy</a>
+                    <a href="#" class="genre-tag">Horror</a>
+                    <a href="#" class="genre-tag">Mystery</a>
+                    <a href="#" class="genre-tag">Romance</a>
+                    <a href="#" class="genre-tag">Sci-Fi</a>
+                    <a href="#" class="genre-tag">Sports</a>
+                    <a href="#" class="genre-tag">Thriller</a>
+                    <a href="#" class="genre-tag">Action</a>
+                    <a href="#" class="genre-tag">Adventure</a>
+                    <a href="#" class="genre-tag">Comedy</a>
+                    <a href="#" class="genre-tag">Drama</a>
+                    <a href="#" class="genre-tag">Fantasy</a>
+                    <a href="#" class="genre-tag">Horror</a>
+                    <a href="#" class="genre-tag">Mystery</a>
+                    <a href="#" class="genre-tag">Romance</a>
+                    <a href="#" class="genre-tag">Sci-Fi</a>
+                    <a href="#" class="genre-tag">Sports</a>
+                    <a href="#" class="genre-tag">Thriller</a>
+                </div>
+            </div>
+            
+        </aside>
+    </main>
+
+    <!-- Footer -->
+<footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo">
+                    <i class="fas fa-play-circle"></i>
+                    Anime<span>Stream</span>
+                    <div class="share-icon">
+                    </div>
+                </div>
+                <p style="margin-top: 15px; color: var(--text-muted); font-size: 0.85rem;">
+                    AnimeStream is a free anime streaming website where you can watch English subbed and dubbed anime online.
+                </p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Movies</a></li>
+                        <li><a href="#">TV Series</a></li>
+                        <li><a href="#">Popular</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 AnimeStream. All rights reserved. This site does not store any files on its server.
+        </div>
+    </footer>
+
+
+</body>
+</html>
