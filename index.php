@@ -25,7 +25,7 @@
 <body>
 
     <nav class="navbar">
-        <div class="logo" w\>
+        <div class="logo">
             <a href="index.php">
             <i class="fas fa-play-circle"></i>
             Anime <span>Stream</span></a>
@@ -58,7 +58,7 @@
         <div class="hero-content">
             <h1>Solo Leveling</h1>
             <p>In a world where hunters, humans who possess magical abilities, must battle deadly monsters to protect the human race from certain annihilation, a notoriously weak hunter named Sung Jinwoo finds himself in a struggle for survival.</p>
-            <a href="pages/watch (1).html" class="btn-watch"><i class="fas fa-play"></i> Watch Now</a>
+            <a href="pages/watch.php" class="btn-watch"><i class="fas fa-play"></i> Watch Now</a>
         </div>
     </header>
 
@@ -71,126 +71,66 @@
                     <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
                 </div>
                 <div class="anime-grid">
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 12</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.9</span>
-                            <img src="assets/images/jujutsu kaisen.jpg" alt="Jujutsu Kaisen">
-                        </div>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 12</span><span class="rating-tag"><i class="fas fa-star"></i> 8.9</span><img src="assets/images/jujutsu kaisen.jpg" alt="Jujutsu Kaisen"></div>
                         <div class="anime-info"><h3>Jujutsu Kaisen</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 1071</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 9.2</span>
-                            <img src="assets/images/one-piece.jpg" alt="One Piece">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 1071</span><span class="rating-tag"><i class="fas fa-star"></i> 9.2</span><img src="assets/images/one-piece.jpg" alt="One Piece"></div>
                         <div class="anime-info"><h3>One Piece</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">Movie</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.5</span>
-                            <img src="assets/images/demon-slayer.jpg" alt="Demon Slayer">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">Movie</span><span class="rating-tag"><i class="fas fa-star"></i> 8.5</span><img src="assets/images/demon-slayer.jpg" alt="Demon Slayer"></div>
                         <div class="anime-info"><h3>Demon Slayer</h3><div class="anime-meta"><span>Movie</span><span>117 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 12</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.7</span>
-                            <img src="assets/images/chainsaw-man.jpg" alt="Chainsaw Man">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 12</span><span class="rating-tag"><i class="fas fa-star"></i> 8.7</span><img src="assets/images/chainsaw-man.jpg" alt="Chainsaw Man"></div>
                         <div class="anime-info"><h3>Chainsaw Man</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 12</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.7</span>
-                            <img src="assets/images/mao.jpg" alt="Mao">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 12</span><span class="rating-tag"><i class="fas fa-star"></i> 8.7</span><img src="assets/images/mao.jpg" alt="Mao"></div>
                         <div class="anime-info"><h3>Mao</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.9</span>
-                            <img src="assets/images/naruto.jpg" alt="Naruto">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 8.9</span><img src="assets/images/naruto.jpg" alt="Naruto"></div>
                         <div class="anime-info"><h3>Naruto Shippuden</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 9.1</span>
-                            <img src="assets/images/fullmetal.jpg" alt="Fullmetal Alchemist">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 9.1</span><img src="assets/images/fullmetal.jpg" alt="Fullmetal Alchemist"></div>
                         <div class="anime-info"><h3>Fullmetal Alchemist: Brotherhood</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 6.9</span>
-                            <img src="assets/images/sword-art.jpg" alt="Sword Art Online">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 6.9</span><img src="assets/images/sword-art.jpg" alt="Sword Art Online"></div>
                         <div class="anime-info"><h3>Sword Art Online</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 6.7</span>
-                            <img src="assets/images/my-hero.jpg" alt="My Hero Academia">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 6.7</span><img src="assets/images/my-hero.jpg" alt="My Hero Academia"></div>
                         <div class="anime-info"><h3>Boku no Hero Academia</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 7.5</span>
-                            <img src="assets/images/mob.jpg" alt="Mob Psycho">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 7.5</span><img src="assets/images/mob.jpg" alt="Mob Psycho"></div>
                         <div class="anime-info"><h3>Mob Psycho 100</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 5.5</span>
-                            <img src="assets/images/Kimi.jpg" alt="Kimi no Na wa">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 5.5</span><img src="assets/images/Kimi.jpg" alt="Kimi no Na wa"></div>
                         <div class="anime-info"><h3>Kimi no Na wa.</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 9.1</span>
-                            <img src="assets/images/hunter.jpg" alt="Hunter x Hunter">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 9.1</span><img src="assets/images/hunter.jpg" alt="Hunter x Hunter"></div>
                         <div class="anime-info"><h3>Hunter x Hunter (2011)</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.4</span>
-                            <img src="assets/images/psycho.jpg" alt="Psycho Pass">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 8.4</span><img src="assets/images/psycho.jpg" alt="Psycho Pass"></div>
                         <div class="anime-info"><h3>Psycho-Pass</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 7.0</span>
-                            <img src="assets/images/tokyo-ghoul.jpg" alt="Tokyo Ghoul">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 7.0</span><img src="assets/images/tokyo-ghoul.jpg" alt="Tokyo Ghoul"></div>
                         <div class="anime-info"><h3>Tokyo Ghoul</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <span class="rating-tag"><i class="fas fa-star"></i> 8.5</span>
-                            <img src="assets/images/aot.jpg" alt="Attack on Titan">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><span class="rating-tag"><i class="fas fa-star"></i> 8.5</span><img src="assets/images/aot.jpg" alt="Attack on Titan"></div>
                         <div class="anime-info"><h3>Attack on Titan</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
+                    </a>
                 </div>
             </section>
 
@@ -200,34 +140,22 @@
                     <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
                 </div>
                 <div class="anime-grid">
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 08</span>
-                            <img src="assets/images/spy-x-family.jpg" alt="Spy x Family">
-                        </div>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 08</span><img src="assets/images/spy-x-family.jpg" alt="Spy x Family"></div>
                         <div class="anime-info"><h3>Spy x Family</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 25</span>
-                            <img src="assets/images/aot.jpg" alt="Attack on Titan">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 25</span><img src="assets/images/aot.jpg" alt="Attack on Titan"></div>
                         <div class="anime-info"><h3>Attack on Titan</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 04</span>
-                            <img src="assets/images/bleach.jpg" alt="Bleach">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 04</span><img src="assets/images/bleach.jpg" alt="Bleach"></div>
                         <div class="anime-info"><h3>Bleach: TYBW</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
-                    <div class="anime-card">
-                        <div class="poster-wrapper">
-                            <span class="episode-tag">EP 12</span>
-                            <img src="assets/images/blue-lock.jpg" alt="Blue Lock">
-                        </div>
+                    </a>
+                    <a href="pages/watch.php" class="anime-card">
+                        <div class="poster-wrapper"><span class="episode-tag">EP 12</span><img src="assets/images/blue-lock.jpg" alt="Blue Lock"></div>
                         <div class="anime-info"><h3>Blue Lock</h3><div class="anime-meta"><span>TV</span><span>24 min</span></div></div>
-                    </div>
+                    </a>
                 </div>
             </section>
         </div>

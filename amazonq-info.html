@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Amazon Q</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #FF9900;
+            --dark: #0f0f0f;
+            --card: #1a1a1a;
+            --card2: #222;
+            --text: #ffffff;
+            --muted: #aaaaaa;
+            --green: #2ecc71;
+            --red: #e74c3c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #1a1a1a, #0f0f0f);
+            border-bottom: 1px solid #333;
+            padding: 80px 5% 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(255,153,0,0.1), transparent);
+            top: -200px; left: 50%;
+            transform: translateX(-50%);
+            border-radius: 50%;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,153,0,0.15);
+            border: 1px solid rgba(255,153,0,0.3);
+            color: var(--primary);
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span { color: var(--primary); }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .stat p {
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        /* Section */
+        .section {
+            padding: 60px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 span { color: var(--primary); }
+
+        .section-title p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* Cards Grid */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid #2a2a2a;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .card-icon {
+            width: 50px; height: 50px;
+            background: rgba(255,153,0,0.15);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            color: var(--primary);
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        /* Feature List */
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        .feature-list li:last-child { border: none; }
+
+        .feature-list li i.yes { color: var(--green); }
+        .feature-list li i.no { color: var(--red); }
+
+        /* Comparison Table */
+        .table-wrapper {
+            overflow-x: auto;
+            border-radius: 15px;
+            border: 1px solid #2a2a2a;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: rgba(255,153,0,0.1);
+        }
+
+        th {
+            padding: 15px 20px;
+            text-align: left;
+            font-size: 0.9rem;
+            color: var(--primary);
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        td {
+            padding: 14px 20px;
+            font-size: 0.85rem;
+            color: var(--muted);
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        tr:last-child td { border: none; }
+
+        tr:hover td { background: rgba(255,153,0,0.03); }
+
+        td .yes { color: var(--green); font-weight: 600; }
+        td .no { color: var(--red); font-weight: 600; }
+
+        /* Language Tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: var(--card2);
+            border: 1px solid #333;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--muted);
+            transition: all 0.3s;
+        }
+
+        .tag:hover {
+            background: rgba(255,153,0,0.15);
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* Version Cards */
+        .version-card {
+            background: var(--card);
+            border-radius: 15px;
+            padding: 35px;
+            border: 1px solid #2a2a2a;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .version-card.featured {
+            border-color: var(--primary);
+        }
+
+        .version-card.featured::before {
+            content: 'YOU ARE HERE';
+            position: absolute;
+            top: 15px; right: -25px;
+            background: var(--primary);
+            color: #000;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 4px 35px;
+            transform: rotate(45deg);
+        }
+
+        .version-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+
+        .version-card .subtitle {
+            color: var(--primary);
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+        }
+
+        /* Tips */
+        .tip-card {
+            background: var(--card);
+            border-left: 4px solid var(--primary);
+            border-radius: 0 10px 10px 0;
+            padding: 20px 25px;
+            margin-bottom: 15px;
+        }
+
+        .tip-card h4 {
+            font-size: 0.95rem;
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+
+        .tip-card p {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        /* Built By */
+        .built-by {
+            background: linear-gradient(135deg, #1a1a1a, #222);
+            border-radius: 20px;
+            padding: 50px;
+            text-align: center;
+            border: 1px solid #2a2a2a;
+        }
+
+        .built-by h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .built-by p {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .company-stats {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .company-stat h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .company-stat p {
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0a0a;
+            border-top: 1px solid #222;
+            padding: 30px 5%;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        footer span { color: var(--primary); }
+
+        /* Divider */
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #333, transparent);
+            margin: 10px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+            .hero-stats { gap: 20px; }
+            .company-stats { gap: 25px; }
+            .built-by { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero -->
+    <div class="hero">
+        <div class="hero-badge"><i class="fab fa-aws"></i> &nbsp; POWERED BY AMAZON WEB SERVICES</div>
+        <h1>Meet <span>Amazon Q</span></h1>
+        <p>Your AI-powered developer assistant built by AWS. Not ChatGPT. Not Claude. Amazon's own AI — living right inside your code editor.</p>
+        <div class="hero-stats">
+            <div class="stat"><h3>200+</h3><p>AWS Services Supported</p></div>
+            <div class="stat"><h3>15+</h3><p>Programming Languages</p></div>
+            <div class="stat"><h3>FREE</h3><p>To Get Started</p></div>
+            <div class="stat"><h3>24/7</h3><p>Always Available</p></div>
+        </div>
+    </div>
+
+    <!-- Two Versions -->
+    <div class="section">
+        <div class="section-title">
+            <h2>Two Versions of <span>Amazon Q</span></h2>
+            <p>Built for different needs — developers and businesses</p>
+        </div>
+        <div class="grid-2">
+            <div class="version-card featured">
+                <div class="card-icon"><i class="fas fa-code"></i></div>
+                <h3>Amazon Q Developer</h3>
+                <p class="subtitle">What you are using right now</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> For developers and programmers</li>
+                    <li><i class="fas fa-check yes"></i> Write, debug and explain code</li>
+                    <li><i class="fas fa-check yes"></i> Build entire projects</li>
+                    <li><i class="fas fa-check yes"></i> Lives inside VS Code</li>
+                    <li><i class="fas fa-check yes"></i> Reads and edits your files</li>
+                </ul>
+            </div>
+            <div class="version-card">
+                <div class="card-icon"><i class="fas fa-building"></i></div>
+                <h3>Amazon Q Business</h3>
+                <p class="subtitle">For companies and enterprises</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> For companies and teams</li>
+                    <li><i class="fas fa-check yes"></i> Answer questions about company data</li>
+                    <li><i class="fas fa-check yes"></i> Automate business tasks</li>
+                    <li><i class="fas fa-check yes"></i> Connect to company documents</li>
+                    <li><i class="fas fa-check yes"></i> Lives inside company software</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- What I Can Do -->
+    <div class="section">
+        <div class="section-title">
+            <h2>What I Can Do <span>For You</span></h2>
+            <p>Everything you need to build, learn and earn</p>
+        </div>
+        <div class="grid-4">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-code"></i></div>
+                <h3>Coding Help</h3>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> Write any code</li>
+                    <li><i class="fas fa-check yes"></i> Debug errors</li>
+                    <li><i class="fas fa-check yes"></i> Explain line by line</li>
+                    <li><i class="fas fa-check yes"></i> Review code</li>
+                    <li><i class="fas fa-check yes"></i> Convert languages</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+                <h3>Project Building</h3>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> Build from scratch</li>
+                    <li><i class="fas fa-check yes"></i> Read your files</li>
+                    <li><i class="fas fa-check yes"></i> Edit your files</li>
+                    <li><i class="fas fa-check yes"></i> Organize structure</li>
+                    <li><i class="fas fa-check yes"></i> Create databases</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Learning</h3>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> Teach any concept</li>
+                    <li><i class="fas fa-check yes"></i> Simple language</li>
+                    <li><i class="fas fa-check yes"></i> Give examples</li>
+                    <li><i class="fas fa-check yes"></i> Answer questions</li>
+                    <li><i class="fas fa-check yes"></i> Step by step guide</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Business Help</h3>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> Plan ideas</li>
+                    <li><i class="fas fa-check yes"></i> Write proposals</li>
+                    <li><i class="fas fa-check yes"></i> Create content</li>
+                    <li><i class="fas fa-check yes"></i> Suggest strategies</li>
+                    <li><i class="fas fa-check yes"></i> Analyze problems</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Languages -->
+    <div class="section">
+        <div class="section-title">
+            <h2>Programming Languages <span>I Know</span></h2>
+            <p>If it's a programming language, I know it</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                <h3>Frontend</h3>
+                <div class="tags" style="margin-top:15px;">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Vue</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-server"></i></div>
+                <h3>Backend</h3>
+                <div class="tags" style="margin-top:15px;">
+                    <span class="tag">PHP</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">C#</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-database"></i></div>
+                <h3>Database</h3>
+                <div class="tags" style="margin-top:15px;">
+                    <span class="tag">MySQL</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">DynamoDB</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Mobile</h3>
+                <div class="tags" style="margin-top:15px;">
+                    <span class="tag">React Native</span>
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Swift</span>
+                    <span class="tag">Kotlin</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-brain"></i></div>
+                <h3>AI / ML</h3>
+                <div class="tags" style="margin-top:15px;">
+                    <span class="tag">Python</span>
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">LangChain</span>
+                    <span class="tag">PyTorch</span>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-cloud"></i></div>
+                <h3>Cloud & Other</h3>
+                <div class="tags" style="margin-top:15px;">
+                    <span class="tag">AWS</span>
+                    <span class="tag">C</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">Go</span>
+                    <span class="tag">Rust</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Comparison -->
+    <div class="section">
+        <div class="section-title">
+            <h2>Amazon Q vs <span>ChatGPT</span></h2>
+            <p>Why Amazon Q is better for developers</p>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Amazon Q</th>
+                        <th>ChatGPT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Lives inside VS Code</td><td><span class="yes">✅ Yes</span></td><td><span class="no">❌ No</span></td></tr>
+                    <tr><td>Reads your actual files</td><td><span class="yes">✅ Yes</span></td><td><span class="no">❌ No</span></td></tr>
+                    <tr><td>Edits your code directly</td><td><span class="yes">✅ Yes</span></td><td><span class="no">❌ No</span></td></tr>
+                    <tr><td>Built for developers</td><td><span class="yes">✅ Yes</span></td><td>Partially</td></tr>
+                    <tr><td>AWS Services integration</td><td><span class="yes">✅ Yes</span></td><td><span class="no">❌ No</span></td></tr>
+                    <tr><td>Free tier available</td><td><span class="yes">✅ Yes</span></td><td>Limited</td></tr>
+                    <tr><td>Made by</td><td>Amazon / AWS</td><td>OpenAI</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Limitations -->
+    <div class="section">
+        <div class="section-title">
+            <h2>My Honest <span>Limitations</span></h2>
+            <p>I believe in being transparent about what I can and cannot do</p>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <h3 style="color:var(--green); margin-bottom:20px;"><i class="fas fa-check-circle"></i> What I CAN Do</h3>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check yes"></i> Write code in any language</li>
+                    <li><i class="fas fa-check yes"></i> Read and edit your files</li>
+                    <li><i class="fas fa-check yes"></i> Build complete projects</li>
+                    <li><i class="fas fa-check yes"></i> Explain any concept simply</li>
+                    <li><i class="fas fa-check yes"></i> Help plan your business</li>
+                    <li><i class="fas fa-check yes"></i> Fix errors and bugs</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3 style="color:var(--red); margin-bottom:20px;"><i class="fas fa-times-circle"></i> What I CANNOT Do</h3>
+                <ul class="feature-list">
+                    <li><i class="fas fa-times no"></i> Browse internet in real time</li>
+                    <li><i class="fas fa-times no"></i> Remember previous conversations</li>
+                    <li><i class="fas fa-times no"></i> Run your code myself</li>
+                    <li><i class="fas fa-times no"></i> Access your database directly</li>
+                    <li><i class="fas fa-times no"></i> Make calls or send emails</li>
+                    <li><i class="fas fa-times no"></i> Guarantee 100% correct answers</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Tips -->
+    <div class="section">
+        <div class="section-title">
+            <h2>How to Get The <span>Most Out of Me</span></h2>
+            <p>Use these tips to get better results every time</p>
+        </div>
+        <div class="grid-2">
+            <div>
+                <div class="tip-card">
+                    <h4><i class="fas fa-bullseye"></i> Be Specific</h4>
+                    <p>The more detail you give me, the better my answer. Don't just say "build a website" — tell me exactly what you need.</p>
+                </div>
+                <div class="tip-card">
+                    <h4><i class="fas fa-file-code"></i> Share Your Files</h4>
+                    <p>Use @filename in VS Code to share your actual files with me. I can read and edit them directly.</p>
+                </div>
+                <div class="tip-card">
+                    <h4><i class="fas fa-user"></i> Tell Me Your Level</h4>
+                    <p>Tell me if you're a beginner or expert. I adjust my explanations based on your experience level.</p>
+                </div>
+            </div>
+            <div>
+                <div class="tip-card">
+                    <h4><i class="fas fa-bug"></i> Paste Your Errors</h4>
+                    <p>When something breaks, paste the exact error message. I can fix it much faster with the actual error.</p>
+                </div>
+                <div class="tip-card">
+                    <h4><i class="fas fa-question-circle"></i> Ask Follow Up Questions</h4>
+                    <p>Don't understand something? Just ask me to explain it differently. I'll keep trying until it's clear.</p>
+                </div>
+                <div class="tip-card">
+                    <h4><i class="fas fa-vial"></i> Always Test My Code</h4>
+                    <p>I sometimes make mistakes. Always run and test the code I give you before delivering to a client.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Built By -->
+    <div class="section">
+        <div class="built-by">
+            <div class="card-icon" style="margin: 0 auto 20px; width:60px; height:60px; font-size:1.8rem;">
+                <i class="fab fa-aws"></i>
+            </div>
+            <h2>Built by <span style="color:var(--primary)">Amazon Web Services</span></h2>
+            <p>The world's largest and most trusted cloud platform</p>
+            <div class="company-stats">
+                <div class="company-stat"><h3>1994</h3><p>Amazon Founded</p></div>
+                <div class="company-stat"><h3>2006</h3><p>AWS Founded</p></div>
+                <div class="company-stat"><h3>#1</h3><p>Cloud Platform</p></div>
+                <div class="company-stat"><h3>200+</h3><p>AWS Services</p></div>
+            </div>
+            <p style="margin-top:25px; font-size:0.85rem;">Used by Netflix, NASA, Airbnb, Samsung and millions more</p>
+        </div>
+    </div>
+
+    <!-- Where I Work -->
+    <div class="section">
+        <div class="section-title">
+            <h2>Where I <span>Work</span></h2>
+            <p>Available across all major development environments</p>
+        </div>
+        <div class="grid-4">
+            <div class="card" style="text-align:center;">
+                <div class="card-icon" style="margin: 0 auto 15px;"><i class="fas fa-code"></i></div>
+                <h3>VS Code</h3>
+                <p style="color:var(--green); font-size:0.85rem;">✅ What you use</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div class="card-icon" style="margin: 0 auto 15px;"><i class="fas fa-laptop-code"></i></div>
+                <h3>JetBrains</h3>
+                <p style="color:var(--green); font-size:0.85rem;">✅ Supported</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div class="card-icon" style="margin: 0 auto 15px;"><i class="fas fa-terminal"></i></div>
+                <h3>Command Line</h3>
+                <p style="color:var(--green); font-size:0.85rem;">✅ Supported</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div class="card-icon" style="margin: 0 auto 15px;"><i class="fas fa-cloud"></i></div>
+                <h3>AWS Console</h3>
+                <p style="color:var(--green); font-size:0.85rem;">✅ Supported</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Built with <span>Amazon Q</span> — Your AI Developer Assistant by <span>AWS</span></p>
+        <p style="margin-top:8px; font-size:0.75rem;">Made by Rajdeep &nbsp;|&nbsp; BSc Computer Science</p>
+    </footer>
+
+</body>
+</html>

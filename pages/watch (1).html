@@ -267,6 +267,27 @@
             border-radius: 10px;
         }
 
+        .anime-details.has-bg {
+            background-color: transparent;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .anime-details.has-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 10px;
+        }
+
+        .anime-details.has-bg > * {
+            position: relative;
+            z-index: 1;
+        }
+
         .details-poster {
             width: 200px;
             flex-shrink: 0;
@@ -610,9 +631,9 @@
             </section>
 
             <!-- Anime Details Section -->
-            <section class="anime-details">
+            <section class="anime-details has-bg" style="background-image: url(https://aniyuki.com/wp-content/uploads/2025/02/aniyuki-solo-leveling-gif-8.gif);">
                 <div class="details-poster">
-                    <img src="/solo.jpg" alt="Solo Leveling">
+                    <img src="../assets/images/solo.jpg" alt="Solo Leveling">
                 </div>
                 <div class="details-info">
                     <h2>Solo Leveling</h2>
@@ -641,7 +662,7 @@
                 <div class="anime-grid">
                     <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/jujutsu kaisen.jpg" alt="Jujutsu Kaisen">
+                            <img src="../assets/images/jujutsu kaisen.jpg" alt="Jujutsu Kaisen">
                         </div>
                         <div class="anime-info">
                             <h3>Jujutsu Kaisen</h3>
@@ -649,7 +670,7 @@
                     </div>
                     <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/chainsaw-man.jpg" alt="Chainsaw Man">
+                            <img src="../assets/images/chainsaw-man.jpg" alt="Chainsaw Man">
                         </div>
                         <div class="anime-info">
                             <h3>Chainsaw Man</h3>
@@ -657,7 +678,7 @@
                     </div>
                     <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/aot.jpg" alt="Attack on Titan">
+                            <img src="../assets/images/aot.jpg" alt="Attack on Titan">
                         </div>
                         <div class="anime-info">
                             <h3>Attack on Titan</h3>
@@ -665,7 +686,7 @@
                     </div>
                     <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/bleach.jpg" alt="Bleach">
+                            <img src="../assets/images/bleach.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>Bleach: TYBW</h3>
@@ -674,7 +695,7 @@
 
                     <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/mao.jpg" alt="Bleach">
+                            <img src="../assets/images/mao.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>Mao</h3>
@@ -683,7 +704,7 @@
 
                      <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/chainsaw-man.jpg" alt="Bleach">
+                            <img src="../assets/images/chainsaw-man.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>Chainsaw Man</h3>
@@ -692,7 +713,7 @@
 
                      <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/bking.jpg" alt="Bleach">
+                            <img src="../assets/images/bking.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>B King</h3>
@@ -701,7 +722,7 @@
 
                      <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/fullmetal.jpg" alt="Bleach">
+                            <img src="../assets/images/fullmetal.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>Fullmetal Alchemist</h3>
@@ -710,7 +731,7 @@
 
                      <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/jujutsu kaisen.jpg" alt="Bleach">
+                            <img src="../assets/images/jujutsu kaisen.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>jujutsu kaisen</h3>
@@ -719,7 +740,7 @@
 
                      <div class="anime-card">
                         <div class="poster-wrapper">
-                            <img src="/demon-slayer.jpg" alt="Bleach">
+                            <img src="../assets/images/demon-slayer.jpg" alt="Bleach">
                         </div>
                         <div class="anime-info">
                             <h3>Demon Slayer</h3>
@@ -733,9 +754,9 @@
             <div class="section-title">
                     <h3>HOTEST PICKED ANIME</h3>
                 </div>
-                        <section class="anime-details" style="background-image: url(https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bzRvYXE0OTd1ZWExZ3hhcTV3Z2F1Y3JkaW16aTZ0eXcxMjN0b3YxdyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/KUsBAKV7zBoc1rADlQ/giphy.gif);">
+                        <section class="anime-details has-bg" style="background-image: url(https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bzRvYXE0OTd1ZWExZ3hhcTV3Z2F1Y3JkaW16aTZ0eXcxMjN0b3YxdyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/KUsBAKV7zBoc1rADlQ/giphy.gif);">
                 <div class="details-poster">
-                    <img src="/demon.jpg" alt="Solo Leveling">
+                    <img src="../assets/images/demon.jpg" alt="Solo Leveling">
                 </div>
                 <div class="details-info">
                     <h2>Demon Slayer</h2>
@@ -769,7 +790,7 @@
                 <ul class="top-anime-list">
                     <li>
                         <span class="rank">01</span>
-                        <img src="/jujutsu kaisen.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/jujutsu kaisen.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Jujutsu Kaisen</h4>
                             <span>TV • 24 eps</span>
@@ -777,7 +798,7 @@
                     </li>
                     <li>
                         <span class="rank">02</span>
-                        <img src="/one-piece.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/one-piece.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>One Piece</h4>
                             <span>TV • 1000+ eps</span>
@@ -785,7 +806,7 @@
                     </li>
                     <li>
                         <span class="rank">03</span>
-                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/chainsaw-man.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Chainsaw Man</h4>
                             <span>TV • 12 eps</span>
@@ -794,7 +815,7 @@
 
                     <li>
                         <span class="rank">04</span>
-                        <img src="/enter.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/enter.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Enter the Garden</h4>
                             <span>TV • 12 eps</span>
@@ -803,7 +824,7 @@
 
                     <li>
                         <span class="rank">05</span>
-                        <img src="/bking.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/bking.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>B.king</h4>
                             <span>TV • 12 eps</span>
@@ -812,7 +833,7 @@
 
                     <li>
                         <span class="rank">06</span>
-                        <img src="/mao.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/mao.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Mao</h4>
                             <span>TV • 12 eps</span>
@@ -821,7 +842,7 @@
 
                     <li>
                         <span class="rank">07</span>
-                        <img src="/class.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/class.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Classroom of Elite</h4>
                             <span>TV • 12 eps</span>
@@ -830,7 +851,7 @@
 
                     <li>
                         <span class="rank">08</span>
-                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/chainsaw-man.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Chainsaw Man</h4>
                             <span>TV • 12 eps</span>
@@ -845,7 +866,7 @@
                 <ul class="top-anime-list">
                     <li>
                         <span class="rank">01</span>
-                        <img src="/aot.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/aot.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Attack on Titan</h4>
                             <span>TV • 75 eps</span>
@@ -853,7 +874,7 @@
                     </li>
                     <li>
                         <span class="rank">02</span>
-                        <img src="/spy-x-family.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/spy-x-family.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Spy x Family</h4>
                             <span>TV • 25 eps</span>
@@ -862,7 +883,7 @@
 
                       <li>
                         <span class="rank">03</span>
-                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/chainsaw-man.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Chainsaw Man</h4>
                             <span>TV • 12 eps</span>
@@ -871,7 +892,7 @@
 
                     <li>
                         <span class="rank">04</span>
-                        <img src="/enter.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/enter.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Enter the Garden</h4>
                             <span>TV • 12 eps</span>
@@ -880,7 +901,7 @@
 
                     <li>
                         <span class="rank">05</span>
-                        <img src="/bking.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/bking.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>B.king</h4>
                             <span>TV • 12 eps</span>
@@ -889,7 +910,7 @@
 
                     <li>
                         <span class="rank">06</span>
-                        <img src="/mao.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/mao.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Mao</h4>
                             <span>TV • 12 eps</span>
@@ -898,7 +919,7 @@
 
                     <li>
                         <span class="rank">07</span>
-                        <img src="/class.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/class.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Classroom of Elite</h4>
                             <span>TV • 12 eps</span>
@@ -907,7 +928,7 @@
 
                     <li>
                         <span class="rank">08</span>
-                        <img src="/chainsaw-man.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/chainsaw-man.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Chainsaw Man</h4>
                             <span>TV • 12 eps</span>
@@ -915,7 +936,7 @@
                     </li>
                     <li>
                         <span class="rank">09</span>
-                        <img src="/demon-slayer.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/demon-slayer.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Demon Slayer</h4>
                             <span>TV • 12 eps</span>
@@ -924,7 +945,7 @@
 
                     <li>
                         <span class="rank">10</span>
-                        <img src="/enter.jpg" class="top-thumb" alt="thumb">
+                        <img src="../assets/images/enter.jpg" class="top-thumb" alt="thumb">
                         <div class="top-info">
                             <h4>Enter the Garden</h4>
                             <span>TV • 12 eps</span>
@@ -978,7 +999,7 @@
     </main>
 
     <!-- Footer -->
-<footer>
+<footer style="border-top: 1px solid #333;">
         <div class="footer-content">
             <div class="footer-logo">
                 <div class="logo">

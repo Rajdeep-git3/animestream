@@ -38,7 +38,7 @@ $stmt = $conn->prepare("INSERT INTO users (username, email, password) VALUES (?,
 $stmt->bind_param("sss", $username, $email, $hashed_password);
 
 if ($stmt->execute()) {
-    header("Location: login.php?registered=1");
+    header("Location: ../login.php?registered=1");
     exit();
 } else {
     die("Something went wrong. Please try again.");
